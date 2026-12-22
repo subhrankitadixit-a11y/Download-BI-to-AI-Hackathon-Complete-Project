@@ -20,9 +20,8 @@ st.markdown(
     }
 
     .stApp {
-        background: radial-gradient(circle at 82% 10%, rgba(39, 80, 173, 0.15), transparent 28%),
-                    linear-gradient(135deg, #11142d 0%, #171d3e 58%, #10162f 100%);
-        color: #f4f7ff;
+        background: linear-gradient(135deg, #f4f8fb 0%, #ffffff 58%, #e8f5fc 100%);
+        color: #0b2239;
     }
 
     .block-container {
@@ -32,7 +31,7 @@ st.markdown(
     }
 
     h1, h2, h3, h4, p, span, label, small {
-        color: #f4f7ff !important;
+        color: #0b2239;
     }
 
     h1 {
@@ -43,10 +42,11 @@ st.markdown(
 
     h2, h3 {
         font-weight: 700;
+        letter-spacing: -0.015em;
     }
 
     [data-testid="stCaptionContainer"] {
-        color: #9ba8ca !important;
+        color: #587184 !important;
     }
 
     [data-testid="stHeader"] {
@@ -54,12 +54,17 @@ st.markdown(
     }
 
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #141934 0%, #11162f 100%);
-        border-right: 1px solid rgba(99, 130, 255, 0.12);
+        background: linear-gradient(180deg, #0b2239 0%, #0070ad 100%);
+        border-right: 1px solid rgba(18, 171, 219, 0.35);
     }
 
+    [data-testid="stSidebar"] h1,
+    [data-testid="stSidebar"] h2,
+    [data-testid="stSidebar"] h3,
+    [data-testid="stSidebar"] p,
+    [data-testid="stSidebar"] label,
     [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
-        color: #9ba8ca !important;
+        color: #ffffff !important;
     }
 
     .sidebar-brand {
@@ -73,8 +78,8 @@ st.markdown(
         width: 38px;
         height: 38px;
         border-radius: 11px;
-        background: linear-gradient(135deg, #ff38a8 0%, #7c4dff 55%, #20aee8 100%);
-        box-shadow: 0 8px 22px rgba(95, 94, 255, 0.32);
+        background: linear-gradient(135deg, #12abdb 0%, #0070ad 100%);
+        box-shadow: 0 8px 22px rgba(18, 171, 219, 0.32);
         position: relative;
     }
 
@@ -98,7 +103,7 @@ st.markdown(
     }
 
     .sidebar-brand-subtitle {
-        color: #7f8db8 !important;
+        color: #d9eff8 !important;
         font-size: 0.72rem;
         margin-top: 2px;
     }
@@ -107,8 +112,8 @@ st.markdown(
         margin: 14px 0;
         padding: 14px;
         border-radius: 12px;
-        background: linear-gradient(135deg, rgba(43, 145, 255, 0.16), rgba(255, 56, 168, 0.10));
-        border: 1px solid rgba(95, 130, 221, 0.18);
+        background: rgba(232, 245, 252, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.24);
     }
 
     .sidebar-status-title {
@@ -139,23 +144,25 @@ st.markdown(
     [data-testid="stForm"],
     [data-testid="stDataFrame"],
     [data-testid="stAlert"] {
-        background: rgba(23, 29, 62, 0.92) !important;
-        border: 1px solid rgba(92, 125, 218, 0.16);
-        border-radius: 12px;
+        background: #ffffff !important;
+        border: 1px solid #dbeaf2;
+        border-radius: 14px;
+        box-shadow: 0 8px 24px rgba(11, 34, 57, 0.07);
     }
 
     [data-testid="stMetric"] {
         padding: 18px 20px;
-        box-shadow: 0 12px 32px rgba(3, 7, 24, 0.18);
+        border-top: 4px solid #12abdb;
+        box-shadow: 0 10px 28px rgba(11, 34, 57, 0.09);
     }
 
     [data-testid="stMetricLabel"] {
-        color: #9ba8ca !important;
+        color: #587184 !important;
         font-size: 0.82rem;
     }
 
     [data-testid="stMetricValue"] {
-        color: #ffffff !important;
+        color: #0070ad !important;
         font-weight: 700;
     }
 
@@ -165,95 +172,247 @@ st.markdown(
 
     [data-testid="stExpander"] summary,
     [data-testid="stExpander"] summary svg {
-        color: #dce5ff !important;
+        color: #0b2239 !important;
     }
 
     .stButton > button,
     .stDownloadButton > button {
         min-height: 42px;
         border: 0;
-        border-radius: 9px;
-        background: linear-gradient(135deg, #ff38a8 0%, #7c4dff 55%, #2b91ff 100%);
+        border-radius: 10px;
+        background: linear-gradient(135deg, #0070ad 0%, #12abdb 100%);
         color: #ffffff !important;
         font-weight: 700;
-        box-shadow: 0 8px 22px rgba(92, 74, 221, 0.28);
+        box-shadow: 0 8px 20px rgba(0, 112, 173, 0.22);
     }
 
     .stButton > button:hover,
     .stDownloadButton > button:hover {
         border: 0;
-        background: linear-gradient(135deg, #ff55b6 0%, #8c63ff 55%, #3aa1ff 100%);
+        background: linear-gradient(135deg, #0b2239 0%, #0070ad 100%);
         color: #ffffff !important;
     }
 
     [data-baseweb="select"] > div,
     [data-baseweb="input"] > div,
     [data-baseweb="base-input"] {
-        background-color: #1b2246 !important;
-        border-color: rgba(122, 145, 210, 0.22) !important;
-        border-radius: 9px;
-        color: #f4f7ff !important;
+        background-color: #ffffff !important;
+        border-color: #bcdbe8 !important;
+        border-radius: 10px;
+        color: #0b2239 !important;
+        box-shadow: 0 3px 10px rgba(11, 34, 57, 0.05);
     }
 
     [data-baseweb="tag"] {
-        background: #293459 !important;
-        color: #ffffff !important;
+        background: #e8f5fc !important;
+        color: #0070ad !important;
     }
 
     [data-testid="stTextInput"] input {
-        color: #ffffff !important;
-        caret-color: #35bdf5;
+        color: #0b2239 !important;
+        caret-color: #0070ad;
     }
 
     [data-testid="stCheckbox"] label span,
     [role="slider"] {
-        color: #dce5ff !important;
+        color: #0b2239 !important;
     }
 
     [data-testid="stSlider"] [data-baseweb="slider"] div {
-        background-color: #293459;
+        background-color: #cfe7f2;
     }
 
     [data-testid="stSlider"] [role="slider"] {
-        background: #28a9ff;
-        border: 3px solid #a2dfff;
+        background: #12abdb;
+        border: 3px solid #e8f5fc;
     }
 
     [data-testid="stTable"] table,
     [data-testid="stDataFrame"] table {
-        color: #dce5ff;
+        color: #0b2239;
     }
 
     [data-testid="stTable"] th,
     [data-testid="stDataFrame"] th {
-        background: #1d2549 !important;
-        color: #aab9df !important;
+        background: #e8f5fc !important;
+        color: #0b2239 !important;
     }
 
     [data-testid="stTable"] td,
     [data-testid="stDataFrame"] td {
-        background: #171d3e !important;
-        color: #edf2ff !important;
+        background: #ffffff !important;
+        color: #0b2239 !important;
     }
 
     hr {
-        border-color: rgba(126, 147, 207, 0.12);
+        border-color: #dbeaf2;
     }
 
     .stInfo, .stWarning, .stError {
-        border-radius: 10px;
+        border-radius: 12px;
     }
 
     [data-testid="stVegaLiteChart"] {
-        background: rgba(20, 25, 52, 0.72);
-        border: 1px solid rgba(92, 125, 218, 0.14);
-        border-radius: 12px;
-        padding: 12px;
+        background: #ffffff;
+        border: 1px solid #dbeaf2;
+        border-radius: 14px;
+        padding: 14px;
+        box-shadow: 0 8px 24px rgba(11, 34, 57, 0.07);
     }
 
     [data-testid="stVegaLiteChart"] canvas,
     [data-testid="stVegaLiteChart"] svg {
         background: transparent;
+    }
+
+    [data-testid="stPopover"] > button {
+        min-height: 42px;
+        border: 0;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #0070ad 0%, #12abdb 100%);
+        color: #ffffff !important;
+        font-weight: 700;
+        box-shadow: 0 8px 20px rgba(0, 112, 173, 0.22);
+    }
+
+    [data-testid="stPopoverBody"] {
+        max-width: 380px;
+        border: 1px solid #bcdbe8;
+        border-radius: 16px;
+        background: #ffffff;
+        box-shadow: 0 18px 50px rgba(11, 34, 57, 0.22);
+    }
+
+    [data-testid="stChatMessage"] {
+        border: 1px solid #dbeaf2;
+        border-radius: 12px;
+        background: #f4f8fb;
+        margin-bottom: 8px;
+    }
+
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
+        background: #0070ad;
+        border-color: #0070ad;
+    }
+
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) * {
+        color: #ffffff !important;
+    }
+
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {
+        background: #e8f5fc;
+    }
+
+    @media (max-width: 800px) {
+        .block-container {
+            padding-top: 1rem;
+        }
+
+        [data-testid="stPopoverBody"] {
+            width: calc(100vw - 24px);
+            max-width: none;
+        }
+
+        [data-testid="stMetric"] {
+            padding: 14px;
+        }
+    }
+
+    /* Enterprise navy theme overrides */
+    .stApp,
+    [data-testid="stAppViewContainer"] {
+        background: #101c2c !important;
+        color: #ffffff;
+    }
+
+    h1, h2, h3, h4, p, span, label, small,
+    [data-testid="stMarkdownContainer"] {
+        color: #ffffff;
+    }
+
+    [data-testid="stCaptionContainer"] {
+        color: #b8c9d9 !important;
+    }
+
+    [data-testid="stSidebar"] {
+        background: #16283d !important;
+        border-right: 1px solid rgba(18, 171, 219, 0.24);
+    }
+
+    [data-testid="stMetric"],
+    [data-testid="stExpander"],
+    [data-testid="stForm"],
+    [data-testid="stDataFrame"],
+    [data-testid="stAlert"],
+    [data-testid="stVegaLiteChart"] {
+        background: #1d344a !important;
+        border: 1px solid rgba(184, 201, 217, 0.16);
+        border-radius: 14px;
+        box-shadow: 0 10px 28px rgba(3, 10, 20, 0.22);
+    }
+
+    [data-testid="stMetricLabel"] {
+        color: #b8c9d9 !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        color: #ffffff !important;
+    }
+
+    [data-testid="stExpander"] summary,
+    [data-testid="stExpander"] summary svg {
+        color: #ffffff !important;
+    }
+
+    [data-testid="stTable"] th,
+    [data-testid="stDataFrame"] th {
+        background: #16283d !important;
+        color: #ffffff !important;
+    }
+
+    [data-testid="stTable"] td,
+    [data-testid="stDataFrame"] td {
+        background: #1d344a !important;
+        color: #ffffff !important;
+    }
+
+    [data-baseweb="select"] > div,
+    [data-baseweb="input"] > div,
+    [data-baseweb="base-input"] {
+        background-color: #1d344a !important;
+        border-color: rgba(184, 201, 217, 0.28) !important;
+        color: #ffffff !important;
+    }
+
+    [data-testid="stTextInput"] input {
+        color: #ffffff !important;
+    }
+
+    [data-testid="stPopoverBody"] {
+        background: #1d344a;
+        border: 1px solid rgba(18, 171, 219, 0.55);
+        color: #ffffff;
+    }
+
+    [data-testid="stPopover"] > button {
+        background: linear-gradient(135deg, #0070ad 0%, #12abdb 100%);
+    }
+
+    [data-testid="stChatMessage"] {
+        background: #1d344a;
+        border-color: rgba(184, 201, 217, 0.18);
+    }
+
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
+        background: #0070ad;
+    }
+
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {
+        background: #263f57;
+    }
+
+    hr {
+        border-color: rgba(184, 201, 217, 0.16);
     }
     </style>
     """,
@@ -304,6 +463,10 @@ if st.session_state.get('selection')!=(page_name,tuple(filters.values()),horizon
     st.session_state.pop('result',None)
     st.session_state['selection']=(page_name,tuple(filters.values()),horizon,use_openai)
 
+welcome_message="Hi! I'm your AI Data Assistant. Ask me anything about this dashboard."
+if 'ask_ai_messages' not in st.session_state:
+    st.session_state['ask_ai_messages']=[{'role':'assistant','content':welcome_message}]
+
 if generate:
     subset=sales
     if country!='All':subset=subset[subset['Country-Region']==country]
@@ -336,6 +499,52 @@ if not result:
     st.stop()
 ctx=result['ctx'];k=ctx['kpis'];fc=result['forecast']
 if result['warning']:st.warning(result['warning']+' Showing available deterministic output where possible.')
+header_columns=st.columns([7,1.2],gap='small')
+with header_columns[1]:
+    with st.popover('Ask AI',use_container_width=True):
+        st.markdown('**AI Data Assistant**')
+        st.caption(page_name)
+
+        with st.container(height=400,border=True):
+            for message in st.session_state['ask_ai_messages']:
+                with st.chat_message(message['role']):
+                    st.markdown(message['content'])
+
+        with st.form('ask_ai_chat_form',clear_on_submit=True):
+            question=st.text_input(
+                'Question',
+                placeholder='Ask about this dashboard...',
+                label_visibility='collapsed'
+            )
+            submitted=st.form_submit_button('Send',use_container_width=True)
+
+        if submitted and question.strip():
+            st.session_state['ask_ai_messages'].append({'role':'user','content':question.strip()})
+            st.session_state['ask_ai_pending']=question.strip()
+            st.rerun()
+
+        pending=st.session_state.pop('ask_ai_pending',None)
+        if pending:
+            if not use_openai:
+                answer='Enable OpenAI in the sidebar to ask questions.'
+            else:
+                try:
+                    with st.spinner('Thinking...'):
+                        answer=ask_openai(
+                            'Answer only from the supplied aggregated dashboard evidence and forecast. If unsupported, say so. No invented numbers or causal claims.',
+                            {
+                                'question':pending,
+                                'conversation':st.session_state['ask_ai_messages'][:-1],
+                                'page':page_name,
+                                'evidence':ctx,
+                                'forecast':fc
+                            }
+                        )
+                except Exception as e:
+                    answer=f'Unable to generate a response: {e}'
+
+            st.session_state['ask_ai_messages'].append({'role':'assistant','content':answer})
+            st.rerun()
 st.markdown('<div id="analytics"></div>', unsafe_allow_html=True)
 st.subheader('1. Dashboard Storytelling')
 a,b,c,d=st.columns(4)
@@ -365,17 +574,17 @@ else:
     ).dropna()
     chart=(
         alt.Chart(chart_data)
-        .mark_line(strokeWidth=3, interpolate='monotone', point=alt.OverlayMarkDef(filled=True, size=45, color='#ffffff'))
+        .mark_line(strokeWidth=3, interpolate='monotone', point=alt.OverlayMarkDef(filled=True, size=45, color='#0070ad'))
         .encode(
-            x=alt.X('month:N', title=None, axis=alt.Axis(labelColor='#9ba8ca', gridColor='#252d56', labelAngle=0)),
-            y=alt.Y('Revenue:Q', title=None, axis=alt.Axis(labelColor='#9ba8ca', gridColor='#252d56')),
+            x=alt.X('month:N', title=None, axis=alt.Axis(labelColor='#b8c9d9', gridColor='#365268', labelAngle=0)),
+            y=alt.Y('Revenue:Q', title=None, axis=alt.Axis(labelColor='#b8c9d9', gridColor='#365268')),
             color=alt.Color(
                 'Series:N',
-                scale=alt.Scale(domain=['Actual revenue','Forecast revenue'], range=['#20aee8','#ff38a8']),
-                legend=alt.Legend(labelColor='#dce5ff', titleColor='#dce5ff', orient='top')
+                scale=alt.Scale(domain=['Actual revenue','Forecast revenue'], range=['#0070ad','#12abdb']),
+                legend=alt.Legend(labelColor='#ffffff', titleColor='#ffffff', orient='top')
             )
         )
-        .properties(height=280, background='#171d3e')
+        .properties(height=280, background='#1d344a')
         .configure_view(strokeWidth=0)
     )
     st.altair_chart(chart,use_container_width=True)
@@ -384,14 +593,4 @@ else:
     if result['explanation']:st.markdown(result['explanation'])
     else:st.info('Forecasts are model-generated estimates, not OpenAI guesses. Review historical trends and validate before decisions.')
 st.divider()
-st.subheader('3. Ask AI about this dashboard')
-question=st.text_input('Ask about the selected dashboard, e.g. Which category leads revenue?')
-if st.button('Ask AI'):
-    if not question.strip():st.warning('Enter a question first.')
-    elif not use_openai:st.info('Enable OpenAI in the sidebar to ask questions.')
-    else:
-        try:
-            answer=ask_openai('Answer only from the supplied aggregated dashboard evidence and forecast. If unsupported, say so. No invented numbers or causal claims.',{'question':question,'page':page_name,'evidence':ctx,'forecast':fc})
-            st.markdown(answer)
-        except Exception as e:st.error(str(e))
 st.download_button('Download analysis JSON',json.dumps({'context':ctx,'forecast':fc},indent=2).encode(),'dashboard_analysis.json','application/json')
